@@ -12,7 +12,7 @@ I design clean architectures, create developer tools and automate the path from 
 **Backend** — `.NET` · `C#` · `ASP.NET Core` · `Aspire` · `Node.js` · `NestJS` · `Bun` · `Hono` · `REST APIs` · `Clean Architecture` · `Vertical Slice`<br>
 **Frontend** — `Angular` · `React` · `Next.js` · `TypeScript` · `Tailwind`<br>
 **Cloud & DevOps** — `Azure` · `AWS` · `Docker` · `Kubernetes` · `Helm` · `Argo CD` · `GitHub Actions` · `Azure Pipelines` · `Terraform` · `SonarCloud`<br>
-**Observability** — `OpenTelemetry` · `Datadog` · `Grafana` · `Serilog`<br>
+**Observability** — `OpenTelemetry` · `Datadog` · `Dynatrace` · `Grafana` · `Serilog`<br>
 **Data & Messaging** — `SQL Server` · `PostgreSQL` · `MongoDB` · `Redis` · `Kafka` · `RabbitMQ`
 
 ## 📜 Certifications
