@@ -18,6 +18,7 @@ I design clean architectures, create developer tools and automate the path from 
 
 | Certification | Code |
 |---|---|
+| Anthropic: Claude Certified Associate – Foundations | — |
 | Microsoft Certified: Azure Fundamentals | AZ-900 |
 | Microsoft Certified: Azure AI Fundamentals | AI-900, AI-901 |
 | Microsoft Certified: Azure Data Fundamentals | DP-900 |
