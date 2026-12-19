@@ -25,3 +25,4 @@ I design clean architectures, create developer tools and automate the path from 
 | Microsoft Certified: Azure Data Fundamentals | DP-900 |
 | GitHub Foundations | GH-900 |
 | GitHub Copilot | GH-300 |
+| GitHub Actions | GH-200 |
